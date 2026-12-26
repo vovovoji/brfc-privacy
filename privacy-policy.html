@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー | バトルレコーダー for チャンピオンズ</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --sub: #475569;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+        "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 1.6rem;
+      margin: 0 0 6px;
+    }
+    .meta {
+      color: var(--sub);
+      font-size: 0.9rem;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p {
+      margin: 0 0 10px;
+      color: var(--sub);
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 1.3em;
+      color: var(--sub);
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .note {
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #1e3a8a;
+      font-size: 0.92rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--sub);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">対象アプリ：バトルレコーダー for チャンピオンズ（アプリID: jp.mimizuku.brfc）</p>
+      <p class="meta">最終更新日：2026年12月26日</p>
+    </header>
+
+    <section class="card">
+      <h2>1. 基本方針</h2>
+      <p>
+        「バトルレコーダー for チャンピオンズ」（以下「本アプリ」）は、利用者のプライバシーを尊重し、
+        画面読み取りデータや対戦ログなどの情報を適切に取り扱います。
+      </p>
+      <div class="note">
+        本アプリは、利用者の画面の映像・画像・動画・登録チームデータを
+        <strong>開発者のサーバーや外部サーバーへ送信・収集しません</strong>。
+        記録と解析は基本すべて利用者の端末内で完結します。<br />
+        ただし、<strong>利用者が対戦詳細画面から手動で送信した場合、または設定で自動送信（初期設定オフ）をオンにした場合のみ</strong>、
+        読み取り精度の改善を目的として、匿名化した対戦ログと端末情報を暗号化通信（HTTPS）で送信します。
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. 取り扱う情報と利用目的</h2>
+      <ul>
+        <li>
+          <strong>画面キャプチャ情報（画面の録画・キャスト / MediaProjection）</strong><br />
+          利用者が明示的に開始操作を行った間のみ、画面上の対戦メッセージ・HP・選出画面・チーム画面などを読み取り、
+          対戦ログの作成やダメージ計算の補助を行うために使用します。取得した画面フレームは端末内のメモリ上で即時処理され、
+          外部へ送信されることはありません。
+        </li>
+        <li>
+          <strong>選択された動画ファイル</strong><br />
+          開発者向け機能等で利用者が明示的に選択した動画ファイルを端末内で読み込み、対戦ログを取り込む目的でのみ使用します。
+          動画ファイル自体やローカルファイル名が外部へ送信されることはありません。
+        </li>
+        <li>
+          <strong>端末内に保存されるデータ</strong><br />
+          作成した対戦ログ、登録チーム、各種設定は利用者の端末内部ストレージにのみ保存されます。
+          これらのデータはアプリ内の削除操作またはアプリのアンインストールによって削除できます。
+          なお、本アプリは端末のクラウド自動バックアップ対象外としています。
+        </li>
+        <li>
+          <strong>アプリ改善用の対戦ログ送信（任意・初期設定オフ）</strong><br />
+          利用者が対戦詳細画面の「改善用にログを送る」を実行した時、または設定で「対戦後にログを送信」（初期設定オフ）をオンにした時の
+          通常対戦終了後に、読み取り精度の改善および不具合修正を目的として以下の情報を暗号化通信（HTTPS）で送信します
+          （動画取り込み分は自動送信の対象外です）。
+          <ul>
+            <li><strong>送信される情報</strong>：匿名化した対戦ログ（読み取った対戦メッセージ、HPの変化、選出ポケモン・相手の手持ち種族名、画面シーン等。トレーナー名は「[トレーナー1]」等の伏せ字へ自動置換します）、重複送信防止用の試合単位ランダムID、端末環境情報（アプリバージョン、Android OSバージョン、機種名、画面解像度）、および手動送信時に利用者が任意で入力したメモ</li>
+            <li><strong>送信されない情報</strong>：画面の映像・画像、動画のローカルファイル名、登録チームデータ（持ち物・特性等）、端末固有ID・広告ID・氏名・メールアドレス等の個人情報（※対戦ログ本文から対戦中に使用したポケモンや技等が推測される場合はあります）</li>
+            <li><strong>保管方法・利用範囲</strong>：送信されたデータは開発者が管理する Google Apps Script を通じて開発者管理の Google ドライブおよびスプレッドシートに保管し、本アプリの品質改善の目的のみに使用します。第三者への販売・提供は行いません。</li>
+            <li><strong>停止方法・保管期間</strong>：自動送信はいつでもアプリ内の設定からオフに戻せます。受信したログは改善・解析に必要な期間保管したうえで適宜削除します。個人や端末に紐づかない匿名データとして保存しているため、送信後の個別特定による削除には原則対応できませんが、ご不明点がある場合は下記お問い合わせ先までご連絡ください。</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. 第三者提供および外部モジュールの利用（Google ML Kit）</h2>
+      <p>
+        本アプリは、対戦メッセージの文字認識（OCR）機能に Google LLC が提供する
+        <strong>Google ML Kit（オンデバイス日本語テキスト認識）</strong>を使用しています。
+      </p>
+      <ul>
+        <li>文字認識処理はすべて端末内で実行され、認識対象の画像や読み取ったテキスト内容が Google へ送信されることはありません。</li>
+        <li>
+          ただし、Google ML Kit は API の保守・品質改善・不正利用防止のために、
+          パフォーマンス指標や診断・利用統計データ等の技術情報を Google へ送信する場合があります。
+        </li>
+      </ul>
+      <p>
+        詳細については Google の公式ポリシーをご確認ください：
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシー ポリシー</a></li>
+        <li><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">ML Kit 利用規約およびプライバシー</a></li>
+      </ul>
+      <p>
+        本アプリは、ユーザー登録・ログイン機能、広告配信 SDK、行動追跡用アクセス解析 SDK を含みません。
+        氏名・住所・電話番号・メールアドレス等の個人情報をアプリから収集することはありません。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. 端末権限の利用目的</h2>
+      <ul>
+        <li><strong>画面の録画・キャスト（MediaProjection）</strong>：対戦画面からメッセージ・HP・選出・チーム情報を読み取るため</li>
+        <li><strong>他のアプリの上に重ねて表示（オーバーレイ）</strong>：対戦中に記録ボタン、対戦状況パネル、簡易ダメージ計算を表示するため</li>
+        <li><strong>通知（POST_NOTIFICATIONS）</strong>：画面読み取りや動画解析の実行中であることを利用者に明示する通知を表示するため</li>
+        <li><strong>ネットワーク通信（INTERNET）</strong>：利用者が任意で実行・有効化した改善用対戦ログの HTTPS 送信、および Google ML Kit の技術的な利用統計通信のため</li>
+        <li><strong>スリープ防止（WAKE_LOCK）</strong>：動画取り込みや持ち物・特性表示の解析中に画面消灯で処理が中断されないようにするため（処理中のみ保持し、完了後に解放します）</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. プライバシーポリシーの変更</h2>
+      <p>
+        法令の変更やアプリ機能の更新等に伴い、本プライバシーポリシーを予告なく改定することがあります。
+        重要な変更がある場合は、本ページおよびアプリ内のお知らせにて周知します。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. お問い合わせ</h2>
+      <p>
+        本アプリのプライバシーに関するお問い合わせは、Google Play ストア掲載ページのデベロッパー連絡先、または下記連絡先までご連絡ください。
+      </p>
+      <p>
+        運営者：mimizuku_c^%<br />
+        連絡先：<a href="mailto:mimizukuccc@gmail.com">mimizukuccc@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      バトルレコーダー for チャンピオンズ（非公式ツール）
+    </footer>
+  </div>
+</body>
+</html>
